@@ -7,6 +7,9 @@ Welcome to the callstatus-notifier wiki!
   - Stop the indicator when a call stops (when call is eneded or rejected), provided no other call is in progress, or prompt a message stating the users who are currently active
 - When the indicator is started, an LED buld is illuminated, and a buzzer is set to active for very short time, just to attract the people, saying a call is going to be started.
 
+##Design
+[[https://github.com/nuwansenaratne/Uploads/blob/master/Call_Notifier_Architecture_Diagram.png]]
+
 ##Issues
 - From the experience we got, Skype library (Skype4COM.dll) has below identified issues.
   - Don't have a way to identify the time where Skype is updating. So, after subscribing for methods like onCallStarted, they are getting unsubscribed once Skype is restarted, after updating.
