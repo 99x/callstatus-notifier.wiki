@@ -16,7 +16,7 @@ Welcome to the callstatus-notifier wiki!
   - Sometimes, already subscribed methods are automatically unsubscribed, so that need to put extra effort to enhance the reliability
 
 ##Hardware
-- Main device we are using is Particle Photon
+- Main device we are using is [Particle Photon](https://github.com/99xt/callstatus-notifier/wiki/Particle-Photon)
 - Indicator (LED bulb)
 - Buzzer
 - Transistor circuit to control the indicator via the Particle Porton
